@@ -1,2 +1,2 @@
 **Welcome to the tg-bot-shelter wiki!**
-![](https://i.pinimg.com/originals/02/65/e6/0265e65863c0d910bf1553816c432275.jpg)
+![](<iframe src="https://assets.pinterest.com/ext/embed.html?id=702631979381835070" height="295" width="236" frameborder="0" scrolling="no" ></iframe>)
